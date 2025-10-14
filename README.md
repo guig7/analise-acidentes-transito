@@ -22,4 +22,6 @@ O projeto também utiliza visualizações para facilitar a compreensão dos padr
 - **Folium**: Mapas interativos para visualização geográfica  
 - **Jupyter Notebook**: Ambiente de desenvolvimento interativo para análise e apresentação dos resultados  
 
+Para ver o mapa melhor, acesse o notebook Colab:
 
+[Análise de Acidentes de Trânsito - Colab](https://colab.research.google.com/drive/1OxnP_rFd9Xr-SiGCFfLGYKlDVPAaT6XZ?usp=sharing)
